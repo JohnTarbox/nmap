@@ -1,0 +1,22 @@
+{
+    "targets": "auto",
+    "default_profile": "quick",
+    "profiles": {
+        "quick": {
+            "description": "Top 100 ports with version detection",
+            "args": "-sV --top-ports 100 -T4"
+        },
+        "full": {
+            "description": "All ports with OS detection and default scripts",
+            "args": "-sV -sC -O -p- -T4"
+        },
+        "ping": {
+            "description": "Host discovery only (no port scan)",
+            "args": "-sn"
+        }
+    },
+    "auto_diff": true,
+    "output_dir": "scans",
+    "report_dir": "reports",
+    "database": "netmap.db"
+}

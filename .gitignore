@@ -1,0 +1,12 @@
+# Auto-generated data
+netmap.db
+scans/
+reports/
+__pycache__/
+*.pyc
+
+# Editor
+*.swp
+*.swo
+*~
+.vscode/
